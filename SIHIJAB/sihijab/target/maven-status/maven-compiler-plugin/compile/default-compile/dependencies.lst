@@ -1,0 +1,10 @@
+classpath:C:\Users\ASUS\.m2\repository\org\mariadb\jdbc\mariadb-java-client\3.3.3\mariadb-java-client-3.3.3.jar	668710:1796954004300
+classpath:C:\Users\ASUS\.m2\repository\com\github\waffle\waffle-jna\3.3.0\waffle-jna-3.3.0.jar	71735:1796954004726
+classpath:C:\Users\ASUS\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar	1879325:1796954014505
+classpath:C:\Users\ASUS\.m2\repository\net\java\dev\jna\jna-platform\5.13.0\jna-platform-5.13.0.jar	1363209:1796954012150
+classpath:C:\Users\ASUS\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.7\jcl-over-slf4j-2.0.7.jar	21143:1796954004854
+classpath:C:\Users\ASUS\.m2\repository\com\github\ben-manes\caffeine\caffeine\2.9.3\caffeine-2.9.3.jar	912143:1796954009909
+classpath:C:\Users\ASUS\.m2\repository\com\google\errorprone\error_prone_annotations\2.10.0\error_prone_annotations-2.10.0.jar	15992:1796954005409
+classpath:C:\Users\ASUS\.m2\repository\org\checkerframework\checker-qual\3.32.0\checker-qual-3.32.0.jar	223972:1796954006356
+classpath:C:\Users\ASUS\.m2\repository\org\xerial\sqlite-jdbc\3.45.3.0\sqlite-jdbc-3.45.3.0.jar	13513352:1796954031333
+classpath:C:\Users\ASUS\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar	41125:1790567243824
